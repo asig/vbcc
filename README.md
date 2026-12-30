@@ -1,7 +1,7 @@
 # README
 
 The `vbcc` toolchain (`vbcc`, `vasm`, `vlink`) taken as-is from http://compilers.de/
-and http://sun.hasenbraten.de/, with a `Makefile` that builds the cross-compiler 
+and [http://sun.hasenbraten.de/](https://web.archive.org/web/20260814102324/http://sun.hasenbraten.de/vbcc/), with a `Makefile` that builds the cross-compiler 
 toolchain targeting Amiga with Kickstart 1.3.
 
 The Makefile is built to suit my needs, but if you're running a halfway decent Linux
